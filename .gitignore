@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.DS_Store
+.idea/
+.vscode/
+*.egg-info/
+dist/
+build/
+
+# local runtime data (see data/.gitignore)
+data/credentials.json
+data/watchlist.db
+data/symbol_master_*.json
